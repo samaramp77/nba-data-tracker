@@ -177,3 +177,43 @@ date,item_id,item,source,value_1,value_2,value_3,value_4,unit,category,team_abbr
 2026-11-28,team:7,Denver Nuggets,nba_standings,11,6,0.64705884,3.5,wins; losses; win percentage; games behind,standings,DEN,,,current
 2026-11-28,team:8,Detroit Pistons,nba_standings,12,6,0.6666667,3,wins; losses; win percentage; games behind,standings,DET,,,current
 2026-11-28,team:9,Golden State Warriors,nba_standings,10,9,0.5263158,5.5,wins; losses; win percentage; games behind,standings,GS,,,current
+2026-11-29,game:401910051,Los Angeles Lakers at Memphis Grizzlies,nba_scoreboard,0,0,0,,home points; away points; home margin,game,MEM,LAL,401910051,11/29 - 4:00 PM EST
+2026-11-29,game:401910052,Boston Celtics at San Antonio Spurs,nba_scoreboard,0,0,0,,home points; away points; home margin,game,SA,BOS,401910052,11/29 - 4:00 PM EST
+2026-11-29,game:401910053,Phoenix Suns at Utah Jazz,nba_scoreboard,0,0,0,,home points; away points; home margin,game,UTAH,PHX,401910053,11/29 - 5:00 PM EST
+2026-11-29,game:401910054,Miami Heat at Cleveland Cavaliers,nba_scoreboard,0,0,0,,home points; away points; home margin,game,CLE,MIA,401910054,11/29 - 3:30 PM EST
+2026-11-29,game:401910055,Orlando Magic at Detroit Pistons,nba_scoreboard,0,0,0,,home points; away points; home margin,game,DET,ORL,401910055,11/29 - 6:00 PM EST
+2026-11-29,game:401910056,Atlanta Hawks at New York Knicks,nba_scoreboard,0,0,0,,home points; away points; home margin,game,NY,ATL,401910056,11/29 - 6:00 PM EST
+2026-11-29,game:401910057,Denver Nuggets at Toronto Raptors,nba_scoreboard,0,0,0,,home points; away points; home margin,game,TOR,DEN,401910057,11/29 - 6:00 PM EST
+2026-11-29,game:401910058,New Orleans Pelicans at Portland Trail Blazers,nba_scoreboard,0,0,0,,home points; away points; home margin,game,POR,NO,401910058,11/29 - 6:00 PM EST
+2026-11-29,game:401910059,LA Clippers at Golden State Warriors,nba_scoreboard,0,0,0,,home points; away points; home margin,game,GS,LAC,401910059,11/29 - 8:30 PM EST
+2026-11-29,game:401910060,Minnesota Timberwolves at Sacramento Kings,nba_scoreboard,0,0,0,,home points; away points; home margin,game,SAC,MIN,401910060,11/29 - 9:00 PM EST
+2026-11-29,team:1,Atlanta Hawks,nba_standings,12,6,0.6666667,2.5,wins; losses; win percentage; games behind,standings,ATL,,,current
+2026-11-29,team:10,Houston Rockets,nba_standings,15,5,0.75,1,wins; losses; win percentage; games behind,standings,HOU,,,current
+2026-11-29,team:11,Indiana Pacers,nba_standings,6,14,0.3,9.5,wins; losses; win percentage; games behind,standings,IND,,,current
+2026-11-29,team:12,LA Clippers,nba_standings,4,14,0.22222222,11,wins; losses; win percentage; games behind,standings,LAC,,,current
+2026-11-29,team:13,Los Angeles Lakers,nba_standings,15,4,0.7894737,0.5,wins; losses; win percentage; games behind,standings,LAL,,,current
+2026-11-29,team:14,Miami Heat,nba_standings,11,7,0.6111111,3.5,wins; losses; win percentage; games behind,standings,MIA,,,current
+2026-11-29,team:15,Milwaukee Bucks,nba_standings,3,18,0.14285715,13,wins; losses; win percentage; games behind,standings,MIL,,,current
+2026-11-29,team:16,Minnesota Timberwolves,nba_standings,14,6,0.7,2,wins; losses; win percentage; games behind,standings,MIN,,,current
+2026-11-29,team:17,Brooklyn Nets,nba_standings,5,14,0.2631579,10,wins; losses; win percentage; games behind,standings,BKN,,,current
+2026-11-29,team:18,New York Knicks,nba_standings,12,7,0.6315789,3,wins; losses; win percentage; games behind,standings,NY,,,current
+2026-11-29,team:19,Orlando Magic,nba_standings,8,10,0.44444445,6.5,wins; losses; win percentage; games behind,standings,ORL,,,current
+2026-11-29,team:2,Boston Celtics,nba_standings,12,7,0.6315789,3,wins; losses; win percentage; games behind,standings,BOS,,,current
+2026-11-29,team:20,Philadelphia 76ers,nba_standings,16,5,0.7619048,0,wins; losses; win percentage; games behind,standings,PHI,,,current
+2026-11-29,team:21,Phoenix Suns,nba_standings,9,9,0.5,6,wins; losses; win percentage; games behind,standings,PHX,,,current
+2026-11-29,team:22,Portland Trail Blazers,nba_standings,13,6,0.68421054,2.5,wins; losses; win percentage; games behind,standings,POR,,,current
+2026-11-29,team:23,Sacramento Kings,nba_standings,2,16,0.11111111,13,wins; losses; win percentage; games behind,standings,SAC,,,current
+2026-11-29,team:24,San Antonio Spurs,nba_standings,16,4,0.8,0,wins; losses; win percentage; games behind,standings,SA,,,current
+2026-11-29,team:25,Oklahoma City Thunder,nba_standings,10,10,0.5,6,wins; losses; win percentage; games behind,standings,OKC,,,current
+2026-11-29,team:26,Utah Jazz,nba_standings,3,17,0.15,13,wins; losses; win percentage; games behind,standings,UTAH,,,current
+2026-11-29,team:27,Washington Wizards,nba_standings,7,13,0.35,8.5,wins; losses; win percentage; games behind,standings,WSH,,,current
+2026-11-29,team:28,Toronto Raptors,nba_standings,7,11,0.3888889,7.5,wins; losses; win percentage; games behind,standings,TOR,,,current
+2026-11-29,team:29,Memphis Grizzlies,nba_standings,15,5,0.75,1,wins; losses; win percentage; games behind,standings,MEM,,,current
+2026-11-29,team:3,New Orleans Pelicans,nba_standings,6,14,0.3,10,wins; losses; win percentage; games behind,standings,NO,,,current
+2026-11-29,team:30,Charlotte Hornets,nba_standings,4,14,0.22222222,10.5,wins; losses; win percentage; games behind,standings,CHA,,,current
+2026-11-29,team:4,Chicago Bulls,nba_standings,7,12,0.36842105,8,wins; losses; win percentage; games behind,standings,CHI,,,current
+2026-11-29,team:5,Cleveland Cavaliers,nba_standings,9,10,0.47368422,6,wins; losses; win percentage; games behind,standings,CLE,,,current
+2026-11-29,team:6,Dallas Mavericks,nba_standings,12,7,0.6315789,3.5,wins; losses; win percentage; games behind,standings,DAL,,,current
+2026-11-29,team:7,Denver Nuggets,nba_standings,11,6,0.64705884,3.5,wins; losses; win percentage; games behind,standings,DEN,,,current
+2026-11-29,team:8,Detroit Pistons,nba_standings,12,6,0.6666667,2.5,wins; losses; win percentage; games behind,standings,DET,,,current
+2026-11-29,team:9,Golden State Warriors,nba_standings,10,9,0.5263158,5.5,wins; losses; win percentage; games behind,standings,GS,,,current
