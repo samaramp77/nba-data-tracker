@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-10T22:43:06.266886Z",
+  "run_time": "2026-12-11T23:30:05.607970Z",
   "first_run_date": "2026-11-24",
-  "days_with_success": 15,
-  "items": 43,
-  "new_today": 13,
-  "gone_today": 0,
+  "days_with_success": 16,
+  "items": 31,
+  "new_today": 1,
+  "gone_today": 13,
   "sources": [
     {
       "name": "nba_scoreboard",
       "ok": true,
-      "count": 13
+      "count": 1
     },
     {
       "name": "nba_standings",
