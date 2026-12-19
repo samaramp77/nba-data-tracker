@@ -789,3 +789,37 @@ date,item_id,item,source,value_1,value_2,value_3,value_4,unit,category,team_abbr
 2026-12-18,team:7,Denver Nuggets,nba_standings,14,11,0.56,7.5,wins; losses; win percentage; games behind,standings,DEN,,,current
 2026-12-18,team:8,Detroit Pistons,nba_standings,15,11,0.5769231,3.5,wins; losses; win percentage; games behind,standings,DET,,,current
 2026-12-18,team:9,Golden State Warriors,nba_standings,14,12,0.53846157,8,wins; losses; win percentage; games behind,standings,GS,,,current
+2026-12-19,game:401910145,Portland Trail Blazers at Charlotte Hornets,nba_scoreboard,0,0,0,,home points; away points; home margin,game,CHA,POR,401910145,12/19 - 6:00 PM EST
+2026-12-19,game:401910146,Orlando Magic at Atlanta Hawks,nba_scoreboard,0,0,0,,home points; away points; home margin,game,ATL,ORL,401910146,12/19 - 7:00 PM EST
+2026-12-19,game:401910147,Chicago Bulls at Dallas Mavericks,nba_scoreboard,0,0,0,,home points; away points; home margin,game,DAL,CHI,401910147,12/19 - 8:00 PM EST
+2026-12-19,game:401910148,Los Angeles Lakers at Denver Nuggets,nba_scoreboard,0,0,0,,home points; away points; home margin,game,DEN,LAL,401910148,12/19 - 9:00 PM EST
+2026-12-19,team:1,Atlanta Hawks,nba_standings,16,10,0.61538464,3,wins; losses; win percentage; games behind,standings,ATL,,,current
+2026-12-19,team:10,Houston Rockets,nba_standings,21,7,0.75,1.5,wins; losses; win percentage; games behind,standings,HOU,,,current
+2026-12-19,team:11,Indiana Pacers,nba_standings,11,16,0.4074074,8.5,wins; losses; win percentage; games behind,standings,IND,,,current
+2026-12-19,team:12,LA Clippers,nba_standings,5,21,0.1923077,16.5,wins; losses; win percentage; games behind,standings,LAC,,,current
+2026-12-19,team:13,Los Angeles Lakers,nba_standings,21,6,0.7777778,1,wins; losses; win percentage; games behind,standings,LAL,,,current
+2026-12-19,team:14,Miami Heat,nba_standings,18,9,0.6666667,1.5,wins; losses; win percentage; games behind,standings,MIA,,,current
+2026-12-19,team:15,Milwaukee Bucks,nba_standings,5,24,0.1724138,15.5,wins; losses; win percentage; games behind,standings,MIL,,,current
+2026-12-19,team:16,Minnesota Timberwolves,nba_standings,20,9,0.6896552,3,wins; losses; win percentage; games behind,standings,MIN,,,current
+2026-12-19,team:17,Brooklyn Nets,nba_standings,9,18,0.33333334,10.5,wins; losses; win percentage; games behind,standings,BKN,,,current
+2026-12-19,team:18,New York Knicks,nba_standings,15,13,0.53571427,5,wins; losses; win percentage; games behind,standings,NY,,,current
+2026-12-19,team:19,Orlando Magic,nba_standings,14,12,0.53846157,5,wins; losses; win percentage; games behind,standings,ORL,,,current
+2026-12-19,team:2,Boston Celtics,nba_standings,20,8,0.71428573,0,wins; losses; win percentage; games behind,standings,BOS,,,current
+2026-12-19,team:20,Philadelphia 76ers,nba_standings,19,9,0.6785714,1,wins; losses; win percentage; games behind,standings,PHI,,,current
+2026-12-19,team:21,Phoenix Suns,nba_standings,13,14,0.4814815,9,wins; losses; win percentage; games behind,standings,PHX,,,current
+2026-12-19,team:22,Portland Trail Blazers,nba_standings,16,11,0.5925926,6,wins; losses; win percentage; games behind,standings,POR,,,current
+2026-12-19,team:23,Sacramento Kings,nba_standings,4,22,0.15384616,17.5,wins; losses; win percentage; games behind,standings,SAC,,,current
+2026-12-19,team:24,San Antonio Spurs,nba_standings,23,6,0.79310346,0,wins; losses; win percentage; games behind,standings,SA,,,current
+2026-12-19,team:25,Oklahoma City Thunder,nba_standings,14,13,0.5185185,8,wins; losses; win percentage; games behind,standings,OKC,,,current
+2026-12-19,team:26,Utah Jazz,nba_standings,7,22,0.2413793,16,wins; losses; win percentage; games behind,standings,UTAH,,,current
+2026-12-19,team:27,Washington Wizards,nba_standings,10,18,0.35714287,10,wins; losses; win percentage; games behind,standings,WSH,,,current
+2026-12-19,team:28,Toronto Raptors,nba_standings,11,16,0.4074074,8.5,wins; losses; win percentage; games behind,standings,TOR,,,current
+2026-12-19,team:29,Memphis Grizzlies,nba_standings,19,10,0.6551724,4,wins; losses; win percentage; games behind,standings,MEM,,,current
+2026-12-19,team:3,New Orleans Pelicans,nba_standings,8,21,0.27586207,15,wins; losses; win percentage; games behind,standings,NO,,,current
+2026-12-19,team:30,Charlotte Hornets,nba_standings,9,17,0.34615386,10,wins; losses; win percentage; games behind,standings,CHA,,,current
+2026-12-19,team:4,Chicago Bulls,nba_standings,12,15,0.44444445,7.5,wins; losses; win percentage; games behind,standings,CHI,,,current
+2026-12-19,team:5,Cleveland Cavaliers,nba_standings,11,17,0.39285713,9,wins; losses; win percentage; games behind,standings,CLE,,,current
+2026-12-19,team:6,Dallas Mavericks,nba_standings,15,11,0.5769231,6.5,wins; losses; win percentage; games behind,standings,DAL,,,current
+2026-12-19,team:7,Denver Nuggets,nba_standings,14,11,0.56,7,wins; losses; win percentage; games behind,standings,DEN,,,current
+2026-12-19,team:8,Detroit Pistons,nba_standings,16,11,0.5925926,3.5,wins; losses; win percentage; games behind,standings,DET,,,current
+2026-12-19,team:9,Golden State Warriors,nba_standings,14,13,0.5185185,8,wins; losses; win percentage; games behind,standings,GS,,,current
