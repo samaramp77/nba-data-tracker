@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-20T12:15:41.431204Z",
+  "run_time": "2026-12-21T15:19:01.455091Z",
   "first_run_date": "2026-11-24",
-  "days_with_success": 24,
+  "days_with_success": 25,
   "items": 40,
   "new_today": 10,
-  "gone_today": 4,
+  "gone_today": 10,
   "sources": [
     {
       "name": "nba_scoreboard",
